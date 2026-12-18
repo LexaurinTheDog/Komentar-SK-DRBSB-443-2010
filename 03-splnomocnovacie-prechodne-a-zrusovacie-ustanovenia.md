@@ -158,6 +158,8 @@ Zrušovacie ustanovenie § 25 zrušilo k 1. januáru 2011 výnos Ministerstva v�
 
 Zrušovacie ustanovenie § 25a zrušilo opatrenie Ministerstva dopravy, výstavby a regionálneho rozvoja Slovenskej republiky č. 453/2011 Z. z., ktorým sa ustanovovali sumy dotácie na rozvoj bývania. Súčasné sumy a limity určuje vykonávací predpis vydávaný podľa § 23.
 
+Zrušenie nadväzuje na zmenu koncepcie určovania výšky dotácie. Zákon dnes v § 8 sám ustanovuje percentuálne sadzby dotácie z obstarávacích nákladov a ich zvýšenie alebo zníženie, kým vykonávaciemu predpisu ponecháva najmä určenie limitov obstarávacích nákladov na 1 m² podlahovej plochy (§ 11 ods. 1 písm. c) a výšky dotácie pri pamiatkových bytoch a technickej vybavenosti. Pri starších zmluvách môže zrušené opatrenie zostať relevantné ako predpis, podľa ktorého bola určená výška dotácie.
+
 ### § 25b
 
 **Znenie predpisu:**
