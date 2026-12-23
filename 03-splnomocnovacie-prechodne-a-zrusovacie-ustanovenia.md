@@ -114,17 +114,15 @@ Prechodné ustanovenie § 24e určovalo, že podmienka podľa § 11 ods. 1 písm
 
 **Znenie predpisu:**
 
-> Podmienka podľa § 11 ods. 1 písm. d) sa použije prvýkrát na posudzovanie žiadosti podanej od 15. januára 2027, ak prílohou žiadosti je právoplatne overený projekt stavby alebo právoplatné rozhodnutie o stavebnom zámere, ak stavebný úrad overil projekt stavby súčasne s vydaním rozhodnutia o stavebnom zámere a ak stavebník podal žiadosť o overenie projektu stavby alebo o vydanie takéhoto rozhodnutia o stavebnom zámere stavebnému úradu od 1. januára 2027.
+> Podmienka podľa § 11 ods. 1 písm. d) sa použije prvýkrát na posudzovanie žiadosti podanej od 15. januára 2028, ak prílohou žiadosti je právoplatne overený projekt stavby alebo právoplatné rozhodnutie o stavebnom zámere, ak stavebný úrad overil projekt stavby súčasne s vydaním rozhodnutia o stavebnom zámere a ak stavebník podal žiadosť o overenie projektu stavby alebo o vydanie takéhoto rozhodnutia o stavebnom zámere stavebnému úradu od 1. januára 2028.
 
-**Výklad:**
+Prechodné ustanovenie § 24f upravuje **nábeh podmienky univerzálneho navrhovania** podľa § 11 ods. 1 písm. d), teda požiadavky, aby v bytovej budove alebo v nebytovej budove so zriadeným výťahom aspoň 15 % obstarávaných nájomných bytov bolo navrhnutých univerzálne z hľadiska stavebných konštrukcií tak, aby ich mohli využívať osoby so zdravotným postihnutím bez dodatočných úprav týchto konštrukcií.
 
-Prechodné ustanovenie § 24f upravuje **nábeh podmienky univerzálneho navrhovania** podľa § 11 ods. 1 písm. d), teda požiadavky, aby v budovách s výťahom aspoň 15 % obstarávaných nájomných bytov bolo navrhnutých tak, aby ich mohli využívať osoby so zdravotným postihnutím bez dodatočných úprav konštrukcií.
+Zákon č. 243/2026 Z. z. s účinnosťou od 1. 1. 2027 posunul nábeh tejto podmienky o jeden rok. Podmienka sa prvýkrát použije na posudzovanie žiadosti podanej od 15. januára 2028 (predtým od 15. januára 2027), a to len ak sú kumulatívne splnené ďalšie predpoklady: prílohou žiadosti je právoplatne overený projekt stavby alebo právoplatné rozhodnutie o stavebnom zámere (ak stavebný úrad overil projekt stavby súčasne s vydaním tohto rozhodnutia) a stavebník podal žiadosť o overenie projektu stavby alebo o vydanie takého rozhodnutia o stavebnom zámere stavebnému úradu od 1. januára 2028 (predtým od 1. januára 2027). Žiadosti o dotáciu podané v roku 2027 sa teda podľa tejto podmienky neposudzujú, aj keď projekt stavby bol stavebnému úradu predložený už po 1. januári 2027.
 
-Podmienka sa prvýkrát použije na posudzovanie žiadosti podanej od 15. januára 2027, a to len ak sú kumulatívne splnené ďalšie predpoklady: prílohou žiadosti je právoplatne overený projekt stavby alebo právoplatné rozhodnutie o stavebnom zámere (ak stavebný úrad overil projekt stavby súčasne s vydaním tohto rozhodnutia) a stavebník podal žiadosť o overenie projektu alebo o vydanie takého rozhodnutia od 1. januára 2027.
+Účelom je, aby sa nová technická požiadavka nevzťahovala na projekty, ktoré boli pripravované a povoľované pred jej zavedením; projektant musí mať možnosť zapracovať univerzálne navrhovanie už do projektu stavby. Pri žiadostiach, ktorých projekt bol predložený stavebnému úradu pred 1. januárom 2028, sa podmienka nepoužije ani pri neskoršom podaní žiadosti o dotáciu.
 
-Účelom je, aby sa nová technická požiadavka nevzťahovala na projekty, ktoré boli pripravované a povoľované pred jej zavedením; projektant musí mať možnosť zapracovať univerzálne navrhovanie už do projektu stavby. Pri žiadostiach, ktorých projekt bol predložený stavebnému úradu pred 1. januárom 2027, sa podmienka nepoužije ani pri neskoršom podaní žiadosti o dotáciu.
-
-**Príklad:** Obec podá žiadosť o dotáciu 20. januára 2027, ale žiadosť o overenie projektu stavby podala stavebnému úradu v novembri 2026. Podmienka 15 % univerzálne navrhnutých bytov sa na jej žiadosť nevzťahuje.
+**Príklad:** Obec podá žiadosť o dotáciu 20. januára 2028, ale žiadosť o overenie projektu stavby podala stavebnému úradu v novembri 2027. Podmienka 15 % univerzálne navrhnutých bytov sa na jej žiadosť nevzťahuje. Ak by obec podala žiadosť o overenie projektu stavby až vo februári 2028 a žiadosť o dotáciu následne v septembri 2028, podmienka podľa § 11 ods. 1 písm. d) sa na ňu už použije.
 
 ### § 24g — Prechodné ustanovenie k úpravám účinným od 1 . januára 2026
 

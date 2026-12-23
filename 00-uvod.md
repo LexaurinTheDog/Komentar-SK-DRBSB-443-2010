@@ -8,9 +8,10 @@
 - **Názov:** zákon o dotáciách na rozvoj bývania a o sociálnom bývaní
 - **Prijatý:** 26. októbra 2010
 - **Účinnosť:** 1. januára 2011 (§ 26)
-- **Komentované konsolidované znenie účinné od:** 1. 1. 2026 (verzia 20260101)
-- **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2010/443/20260101.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2010/443/ZZ_2010_443_20260101.pdf)
-- **Budúce znenia:** ku dňu spracovania (18. 12. 2026) Slov-Lex eviduje budúce znenie účinné od 1. 1. 2027 (verzia 20270101). Komentár sa týka výlučne znenia účinného od 1. 1. 2026; obsah budúceho znenia nevykladá.
+- **Komentované konsolidované znenie účinné od:** 1. 1. 2027 (verzia 20270101)
+- **Aktualizácia:** Komentár bol aktualizovaný na znenie účinné od 1. 1. 2027; prepracované boli ustanovenia § 24f.
+- **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2010/443/20270101.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2010/443/ZZ_2010_443_20270101.pdf)
+- **Budúce znenia:** ku dňu aktualizácie Slov-Lex neeviduje žiadne budúce znenie. Komentár sa týka znenia účinného od 1. 1. 2027.
 
 ## Systematika zákona
 

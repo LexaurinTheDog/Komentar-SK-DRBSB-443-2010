@@ -5,9 +5,10 @@ Odborný komentár k slovenskému zákonu, ktorý upravuje štátne dotácie na 
 Úplný názov predpisu: zákon č. 443/2010 Z. z. o dotáciách na rozvoj bývania a o sociálnom bývaní.
 
 - **Rozsah:** 33 jednotiek (§ 1 – § 26 vrátane § 24a – § 24g a § 25a – § 25c) v 3 kapitolách, každá s doslovným znením a výkladom. Paragrafy § 6, § 9 a § 14 komentované konsolidované znenie neobsahuje.
-- **Konsolidované znenie účinné od:** 1. 1. 2026 (verzia 20260101), účinné aj ku dňu spracovania (18. 12. 2026).
-- **Zdroj:** [slov-lex.sk — znenie 20260101](https://static.slov-lex.sk/static/SK/ZZ/2010/443/20260101.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2010/443/ZZ_2010_443_20260101.pdf).
-- **Budúce znenia:** ku dňu spracovania Slov-Lex eviduje budúce znenie účinné od 1. 1. 2027 (verzia 20270101). Komentár sa ho netýka a jeho obsah nevykladá.
+- **Konsolidované znenie účinné od:** 1. 1. 2027 (verzia 20270101).
+- **Aktualizácia:** Komentár bol aktualizovaný na znenie účinné od 1. 1. 2027; prepracované boli ustanovenia § 24f.
+- **Zdroj:** [slov-lex.sk — znenie 20270101](https://static.slov-lex.sk/static/SK/ZZ/2010/443/20270101.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2010/443/ZZ_2010_443_20270101.pdf).
+- **Budúce znenia:** ku dňu aktualizácie Slov-Lex neeviduje žiadne budúce znenie.
 
 ## Obsah
 
@@ -15,7 +16,7 @@ Pozri [INDEX.md](INDEX.md) — prehľad kapitol. Systematika zákona a členenie
 
 ## Metóda
 
-Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné od 1. 1. 2026) a overené kontrolným súčtom SHA-256. Výklad vychádza zo samotného textu zákona a z jeho poznámok pod čiarou, bez použitia komerčných právnych databáz. Vykonávacie predpisy ministerstva (sumy dotácií, limity obstarávacích nákladov, vzor tlačiva žiadosti) ani predpisy, na ktoré zákon odkazuje, nie sú súčasťou komentovaného textu. Príklady sú fiktívne. **Judikatúra nie je súčasťou tejto verzie.**
+Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné od 1. 1. 2027) a overené kontrolným súčtom SHA-256. Výklad vychádza zo samotného textu zákona a z jeho poznámok pod čiarou, bez použitia komerčných právnych databáz. Vykonávacie predpisy ministerstva (sumy dotácií, limity obstarávacích nákladov, vzor tlačiva žiadosti) ani predpisy, na ktoré zákon odkazuje, nie sú súčasťou komentovaného textu. Príklady sú fiktívne. **Judikatúra nie je súčasťou tejto verzie.**
 
 ## Licencia
 
