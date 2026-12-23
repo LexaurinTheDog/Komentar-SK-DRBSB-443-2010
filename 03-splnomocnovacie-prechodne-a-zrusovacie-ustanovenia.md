@@ -116,6 +116,8 @@ Prechodné ustanovenie § 24e určovalo, že podmienka podľa § 11 ods. 1 písm
 
 > Podmienka podľa § 11 ods. 1 písm. d) sa použije prvýkrát na posudzovanie žiadosti podanej od 15. januára 2028, ak prílohou žiadosti je právoplatne overený projekt stavby alebo právoplatné rozhodnutie o stavebnom zámere, ak stavebný úrad overil projekt stavby súčasne s vydaním rozhodnutia o stavebnom zámere a ak stavebník podal žiadosť o overenie projektu stavby alebo o vydanie takéhoto rozhodnutia o stavebnom zámere stavebnému úradu od 1. januára 2028.
 
+**Výklad:**
+
 Prechodné ustanovenie § 24f upravuje **nábeh podmienky univerzálneho navrhovania** podľa § 11 ods. 1 písm. d), teda požiadavky, aby v bytovej budove alebo v nebytovej budove so zriadeným výťahom aspoň 15 % obstarávaných nájomných bytov bolo navrhnutých univerzálne z hľadiska stavebných konštrukcií tak, aby ich mohli využívať osoby so zdravotným postihnutím bez dodatočných úprav týchto konštrukcií.
 
 Zákon č. 243/2026 Z. z. s účinnosťou od 1. 1. 2027 posunul nábeh tejto podmienky o jeden rok. Podmienka sa prvýkrát použije na posudzovanie žiadosti podanej od 15. januára 2028 (predtým od 15. januára 2027), a to len ak sú kumulatívne splnené ďalšie predpoklady: prílohou žiadosti je právoplatne overený projekt stavby alebo právoplatné rozhodnutie o stavebnom zámere (ak stavebný úrad overil projekt stavby súčasne s vydaním tohto rozhodnutia) a stavebník podal žiadosť o overenie projektu stavby alebo o vydanie takého rozhodnutia o stavebnom zámere stavebnému úradu od 1. januára 2028 (predtým od 1. januára 2027). Žiadosti o dotáciu podané v roku 2027 sa teda podľa tejto podmienky neposudzujú, aj keď projekt stavby bol stavebnému úradu predložený už po 1. januári 2027.
